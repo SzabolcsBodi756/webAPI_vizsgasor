@@ -166,3 +166,26 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
+
+/*
+Ezek itt minta kódok az adatbázis tényleges létrehozásához
+
+CREATE DATABASE adatbazis_neve 
+CHARACTER SET utf8mb4 
+COLLATE utf8mb4_hungarian_ci; 
+
+CREATE TABLE books( 
+    book_id int(11) PRIMARY KEY, 
+    title varchar(200), 
+    publish_date date, 
+    author_id int(11), 
+    category_id int(11), 
+
+    CONSTRAINT authors 
+    FOREIGN KEY (author_id) 
+    REFERENCES authors(author_id) 
+    ON DELETE CASCADE 
+);
+
+*/
