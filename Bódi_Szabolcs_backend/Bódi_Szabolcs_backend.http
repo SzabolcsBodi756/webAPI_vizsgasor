@@ -1,0 +1,6 @@
+@Bódi_Szabolcs_backend_HostAddress = http://localhost:5036
+
+GET {{Bódi_Szabolcs_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

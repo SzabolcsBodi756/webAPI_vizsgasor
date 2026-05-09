@@ -1,0 +1,69 @@
+[
+  {
+    "ContainingType": "B\u00F3di_Szabolcs_backend.Controllers.AuthorsController",
+    "Method": "NumOfAuthors",
+    "RelativePath": "api/Authors/feladat12",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "B\u00F3di_Szabolcs_backend.Controllers.AuthorsController",
+    "Method": "Get",
+    "RelativePath": "api/Authors/feladat9",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "B\u00F3di_Szabolcs_backend.Controllers.BooksController",
+    "Method": "Get",
+    "RelativePath": "api/Books/feladat10",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "B\u00F3di_Szabolcs_backend.Controllers.BooksController",
+    "Method": "AddNewBook",
+    "RelativePath": "api/Books/feladat13",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "book",
+        "Type": "B\u00F3di_Szabolcs_backend.Models.Book",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "B\u00F3di_Szabolcs_backend.Controllers.CategoriesController",
+    "Method": "Get",
+    "RelativePath": "api/Categories/feladat11",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
