@@ -188,6 +188,46 @@ CREATE TABLE books(
     ON DELETE CASCADE 
 );
 
+Ezek a kódok a mySQL feladathoz kellenek:
+
+SELECT Orders.OrderID, Customers.CustomerName, Orders.OrderDate
+FROM Orders
+JOIN Customers ON Orders.CustomerID=Customers.CustomerID;
+
+SELECT DISTINCT Country FROM Customers;
+
+SELECT * FROM Products
+ORDER BY Price;
+
+SELECT * FROM Customers
+WHERE NOT Country = 'Germany';
+
+SELECT column_name(s)
+FROM table_name
+WHERE condition
+LIMIT number;
+
+SELECT COUNT(*)
+FROM Products;
+
+SELECT column1, column2, ...
+FROM table_name
+WHERE columnN LIKE pattern;
+
+SELECT column_name(s)
+FROM table_name
+WHERE column_name BETWEEN value1 AND value2;
+
+SELECT column_name(s)
+FROM table_name
+WHERE column_name IN (value1, value2, ...);
+
+SELECT column1, aggregate_function(column2), column3, ...
+FROM table_name
+WHERE condition
+GROUP BY column1, column3
+ORDER BY column_name;
+
 Ezek a kódok a c# webAPI-hoz kellenek:
 
 Program.cs:
